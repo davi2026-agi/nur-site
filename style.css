@@ -1,0 +1,24 @@
+:root{--bg:#F7F4EA;--ink:#15251F;--muted:#5F6B5D;--green:#0E3B31;--line:#E1DAC7;--card:#FFFDF7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.w{max-width:700px;margin:0 auto;padding:30px 22px 80px}
+header{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line);margin-bottom:36px;gap:14px}
+.b{font-family:Georgia,"Times New Roman",serif;font-size:22px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.b i{font-style:normal;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-inline-start:9px}
+nav a{font-size:13px;color:var(--muted);text-decoration:none;margin-inline-start:14px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:32px;line-height:1.25;margin:0 0 8px}
+.upd{color:var(--muted);font-size:13px;margin:0 0 30px}
+h2{font-size:16.5px;margin:32px 0 8px;font-weight:600}
+h3{font-size:16px;margin:26px 0 4px;font-weight:600}
+p{margin:0 0 12px;color:#2C3A33}
+a{color:var(--green)}
+.kicker{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8A6A2F;margin:0 0 12px}
+.lead{font-family:Georgia,"Times New Roman",serif;font-size:34px;line-height:1.22;letter-spacing:-.01em;margin:0 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin:26px 0 34px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-size:14.5px;text-decoration:none;border:1px solid var(--green)}
+.btn.p{background:var(--green);color:#FBF8EE}
+.btn.s{color:var(--green);background:transparent}
+hr{border:0;border-top:1px solid var(--line);margin:34px 0}
+.note{margin-top:38px;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-radius:13px;font-size:14.5px;color:#2C3A33}
+footer{margin-top:50px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+footer a{color:var(--muted);text-decoration:none;margin-inline-end:16px}
